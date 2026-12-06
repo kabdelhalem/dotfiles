@@ -1,0 +1,9 @@
+[Unit]
+Description=GeoClue agent (lets geoclue serve location to automatic-timezoned)
+
+[Service]
+ExecStart=/usr/lib/geoclue-2.0/demos/agent
+Restart=on-failure
+
+[Install]
+WantedBy=default.target

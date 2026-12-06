@@ -1,0 +1,6 @@
+// Let the desktop user set the timezone without a password (automatic-timezoned runs as that user).
+polkit.addRule(function(action, subject) {
+  if (action.id == "org.freedesktop.timedate1.set-timezone" && subject.user == "kabdelhalem") {
+    return polkit.Result.YES;
+  }
+});

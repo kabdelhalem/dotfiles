@@ -1,2 +1,7 @@
 .config/hypr/local.conf
 .config/hypr/local.lua
+
+# WireGuard configs hold private keys: never commit
+wg*.conf
+*.wg.conf
+wireguard/

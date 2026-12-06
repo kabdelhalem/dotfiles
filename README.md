@@ -89,6 +89,7 @@ dotfiles/
 │   └── nvtop/         interface.ini
 ├── scripts/           worktree slots · urgent-flash · maintenance · README.md
 ├── update-check/      systemd service + timer for update counts
+├── auto-timezone/     geoclue + automatic-timezoned setup, VPN bypass for wg0
 ├── wallpaper.jpg
 └── README.md          ← you are here
 ```

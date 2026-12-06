@@ -1,0 +1,14 @@
+[Unit]
+Description=Automatically update system timezone based on location
+Requires=geoclue.service
+After=geoclue.service network-online.target
+Wants=network-online.target
+
+[Service]
+User=kabdelhalem
+ExecStart=/usr/bin/automatic-timezoned
+Restart=on-failure
+RestartSec=30
+
+[Install]
+WantedBy=multi-user.target
